@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elevate Social | Premium Social Media Marketing</title>
+    <title>Elevate Social | Logo Gallery</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Global Styles */
         :root {
             --primary: #2563eb;
             --secondary: #4f46e5;
@@ -24,633 +23,572 @@
         }
         
         body {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(79, 70, 229, 0.1) 100%);
             color: var(--dark);
-            background-color: var(--light);
-            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
         }
         
         .container {
-            width: 90%;
             max-width: 1200px;
             margin: 0 auto;
-            padding: 0 20px;
         }
         
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-            text-decoration: none;
-            border-radius: 30px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            border: none;
-            cursor: pointer;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-        }
-        
-        .btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
-            background: linear-gradient(135deg, var(--secondary), var(--primary));
-        }
-        
-        section {
-            padding: 80px 0;
-        }
-        
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-            font-size: 2.5rem;
-            color: var(--dark);
-        }
-        
-        .section-title span {
-            color: var(--primary);
-        }
-        
-        /* Header Styles */
         header {
-            background-color: white;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-        
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-        }
-        
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--primary);
-            display: flex;
-            align-items: center;
-        }
-        
-        .logo span {
-            color: var(--accent);
-        }
-        
-        .logo-image {
-            width: 50px;
-            height: 50px;
-            margin-right: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 10px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-            font-weight: bold;
-            font-size: 20px;
-        }
-        
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-        
-        .nav-links li {
-            margin-left: 30px;
-        }
-        
-        .nav-links a {
-            text-decoration: none;
-            color: var(--dark);
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-        
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-        
-        /* Logo Showcase Section */
-        .logo-showcase {
             text-align: center;
-            padding: 120px 0 80px;
-            background: linear-gradient(135deg, rgba(37, 99, 235, 0.1) 0%, rgba(79, 70, 229, 0.1) 100%);
+            padding: 30px 0;
         }
         
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin: 30px 0;
-        }
-        
-        .logo-large {
-            width: 200px;
-            height: 200px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 25px;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-            font-weight: bold;
-            font-size: 60px;
-            margin-bottom: 20px;
-            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
-        }
-        
-        .logo-large span {
-            color: var(--accent);
-        }
-        
-        .logo-download-text {
-            margin: 20px 0;
-            color: var(--gray);
-            font-size: 1.1rem;
-        }
-        
-        /* Hero Section */
-        .hero {
-            padding-top: 50px;
-            padding-bottom: 80px;
-            background: white;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .hero-content {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-        
-        .hero-text {
-            flex: 1;
-            padding-right: 30px;
-        }
-        
-        .hero-text h1 {
-            font-size: 3.5rem;
-            margin-bottom: 20px;
-            line-height: 1.2;
-        }
-        
-        .hero-text p {
-            font-size: 1.2rem;
-            color: var(--gray);
-            margin-bottom: 30px;
-        }
-        
-        .hero-image {
-            flex: 1;
-            text-align: center;
-            position: relative;
-        }
-        
-        .hero-image img {
-            max-width: 100%;
-            animation: float 3.5s ease-in-out infinite;
-        }
-        
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-20px); }
-            100% { transform: translateY(0px); }
-        }
-        
-        /* Services Section */
-        .services {
-            background-color: white;
-        }
-        
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-        
-        .service-card {
-            background: white;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            text-align: center;
-        }
-        
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-        }
-        
-        .service-icon {
-            font-size: 2.5rem;
-            color: var(--primary);
-            margin-bottom: 20px;
-        }
-        
-        .service-card h3 {
+        h1 {
+            font-size: 2.8rem;
             margin-bottom: 15px;
-            font-size: 1.5rem;
+            color: var(--primary);
         }
         
-        /* Testimonials Section */
-        .testimonials {
-            background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(79, 70, 229, 0.05) 100%);
+        h1 span {
+            color: var(--accent);
         }
         
-        .testimonials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-        
-        .testimonial-card {
-            background: white;
-            border-radius: 10px;
-            padding: 30px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-        }
-        
-        .testimonial-text {
-            font-style: italic;
-            margin-bottom: 20px;
-            color: var(--gray);
-        }
-        
-        .testimonial-author {
-            display: flex;
-            align-items: center;
-        }
-        
-        .author-image {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            overflow: hidden;
-            margin-right: 15px;
-        }
-        
-        .author-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        
-        .author-details h4 {
-            margin-bottom: 5px;
-        }
-        
-        .author-details p {
-            color: var(--gray);
-            font-size: 0.9rem;
-        }
-        
-        /* CTA Section */
-        .cta {
-            text-align: center;
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
-            color: white;
-        }
-        
-        .cta h2 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
-        
-        .cta p {
+        .subtitle {
             font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
             margin-bottom: 30px;
-            max-width: 700px;
-            margin-left: auto;
-            margin-right: auto;
+            text-align: center;
         }
         
-        /* Footer */
-        footer {
-            background-color: var(--dark);
-            color: white;
-            padding: 60px 0 30px;
-        }
-        
-        .footer-content {
+        .logo-gallery {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
             margin-bottom: 40px;
         }
         
-        .footer-column h3 {
-            font-size: 1.5rem;
-            margin-bottom: 20px;
-            color: var(--primary);
+        .logo-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
         
-        .footer-column p {
-            margin-bottom: 20px;
-            color: #cbd5e1;
+        .logo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
         }
         
-        .social-links {
+        .logo-display {
+            height: 220px;
             display: flex;
-            gap: 15px;
-        }
-        
-        .social-links a {
-            display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: 40px;
-            height: 40px;
-            background-color: rgba(255, 255, 255, 0.1);
-            border-radius: 50%;
-            color: white;
-            text-decoration: none;
-            transition: all 0.3s ease;
+            padding: 20px;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
         }
         
-        .social-links a:hover {
-            background-color: var(--primary);
-            transform: translateY(-3px);
-        }
-        
-        .footer-column ul {
-            list-style: none;
-        }
-        
-        .footer-column ul li {
-            margin-bottom: 10px;
-        }
-        
-        .footer-column ul li a {
-            color: #cbd5e1;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-        
-        .footer-column ul li a:hover {
-            color: var(--primary);
-        }
-        
-        .copyright {
+        .logo-content {
+            padding: 20px;
             text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            color: #cbd5e1;
+        }
+        
+        .logo-content h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: var(--gray);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .logo-actions {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .action-btn {
+            padding: 8px 15px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+        
+        .action-btn:hover {
+            background: var(--secondary);
+        }
+        
+        .logo-1 { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 20px; border-radius: 15px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .logo-2 { background: white; color: var(--primary); padding: 20px; border-radius: 50%; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 5px solid var(--primary); }
+        .logo-3 { background: linear-gradient(135deg, var(--dark), var(--secondary)); color: white; padding: 20px; border-radius: 10px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .logo-4 { background: var(--light); color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .logo-4:before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: linear-gradient(45deg, transparent, rgba(37, 99, 235, 0.1), transparent); transform: rotate(45deg); }
+        .logo-5 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 0 0 10px var(--light), 0 0 0 15px var(--primary); }
+        
+        .logo-6 { background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; padding: 20px; border-radius: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .logo-7 { background: var(--dark); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); }
+        .logo-8 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 3px dashed var(--accent); border-radius: 10px; }
+        .logo-9 { background: linear-gradient(135deg, var(--secondary), var(--accent)); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50px 10px 50px 10px; }
+        .logo-10 { background: var(--light); color: var(--dark); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+        .logo-10:after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 10px; background: linear-gradient(90deg, var(--primary), var(--accent)); }
+        
+        .logo-11 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 5px 20px rgba(0,0,0,0.1); border-left: 5px solid var(--accent); }
+        .logo-12 { background: linear-gradient(135deg, var(--primary), var(--dark)); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 30px 0 30px 0; }
+        .logo-13 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px solid var(--primary); position: relative; }
+        .logo-13:before { content: ''; position: absolute; width: 30px; height: 30px; border-top: 3px solid var(--accent); border-left: 3px solid var(--accent); top: 10px; left: 10px; }
+        .logo-13:after { content: ''; position: absolute; width: 30px; height: 30px; border-bottom: 3px solid var(--accent); border-right: 3px solid var(--accent); bottom: 10px; right: 10px; }
+        .logo-14 { background: var(--accent); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; opacity: 0.9; }
+        .logo-15 { background: linear-gradient(135deg, var(--light), white); color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: inset 0 0 0 3px var(--primary); border-radius: 15px; }
+        
+        .logo-16 { background: var(--primary); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; clip-path: polygon(0 0, 100% 0, 100% 80%, 80% 100%, 0 100%); }
+        .logo-17 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 5px; box-shadow: 0 10px 30px rgba(37, 99, 235, 0.2); }
+        .logo-18 { background: linear-gradient(135deg, var(--secondary), var(--dark)); color: white; padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 100px 100px 20px 20px; }
+        .logo-19 { background: white; color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+        .logo-19:before { content: ''; position: absolute; width: 30px; height: 200%; background: linear-gradient(var(--primary), var(--accent)); animation: rotate 5s linear infinite; }
+        @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+        .logo-20 { background: var(--light); color: var(--primary); padding: 20px; width: 200px; height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px solid var(--primary); border-radius: 10px; position: relative; }
+        .logo-20:after { content: ''; position: absolute; top: 5px; left: 5px; right: 5px; bottom: 5px; border: 1px solid var(--accent); border-radius: 5px; }
+        
+        .logo-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .logo-subtitle {
+            font-size: 0.8rem;
+            opacity: 0.9;
+        }
+        
+        .logo-accent {
+            color: var(--accent);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: var(--gray);
             font-size: 0.9rem;
         }
         
-        /* Responsive Design */
-        @media (max-width: 992px) {
-            .hero-content {
-                flex-direction: column;
-                text-align: center;
-            }
-            
-            .hero-text {
-                padding-right: 0;
-                margin-bottom: 40px;
-            }
-            
-            .hero-text h1 {
-                font-size: 2.8rem;
-            }
-        }
-        
         @media (max-width: 768px) {
-            .nav-links {
-                display: none;
+            .logo-gallery {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
             }
             
-            .section-title {
-                font-size: 2rem;
-            }
-            
-            .hero-text h1 {
+            h1 {
                 font-size: 2.2rem;
             }
         }
     </style>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">
-                    <div class="logo-image">E<span>S</span></div>
-                    Elevate<span>Social</span>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#results">Results</a></li>
-                    <li><a href="#testimonials">Testimonials</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+    <div class="container">
+        <header>
+            <h1>Elevate<span>Social</span> Logo Gallery</h1>
+            <p class="subtitle">Browse through 20 professionally designed logo options for your social media marketing business. Each logo follows your brand colors and includes a motivational quote.</p>
+        </header>
+        
+        <div class="instructions">
+            <p><i class="fas fa-info-circle"></i> To save a logo: Right-click on the logo and select "Save Image As", or take a screenshot and crop it to the logo dimensions.</p>
         </div>
-    </header>
-
-    <!-- Logo Showcase Section -->
-    <section class="logo-showcase">
-        <div class="container">
-            <h2 class="section-title">Our <span>Logo</span></h2>
-            <div class="logo-container">
-                <div class="logo-large">E<span>S</span></div>
-                <p class="logo-download-text">This logo is designed to be easily screenshotted and cropped for use as your TikTok profile image or other social media profiles.</p>
-                <p>For best results: screenshot on your phone, then crop to a square around the logo.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Transform Your Social Media Presence</h1>
-                    <p>We help brands grow their online presence with data-driven social media strategies that deliver real results. Join the ranks of industry leaders who trust us with their digital marketing.</p>
-                    <a href="#" class="btn" id="appointmentBtn">Book An Appointment</a>
-                </div>
-                <div class="hero-image">
-                    <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=700&q=80" alt="Social Media Marketing">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <h2 class="section-title">Our <span>Services</span></h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Social Media Strategy</h3>
-                    <p>Custom strategies designed to achieve your business goals and maximize ROI through social media channels.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-pencil-alt"></i>
-                    </div>
-                    <h3>Content Creation</h3>
-                    <p>Engaging, platform-specific content that captures attention and drives meaningful engagement with your audience.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-ad"></i>
-                    </div>
-                    <h3>Paid Social Advertising</h3>
-                    <p>Targeted advertising campaigns that reach the right audience at the right time with compelling messaging.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Results Section -->
-    <section class="results" id="results" style="background-color: #f8fafc;">
-        <div class="container">
-            <h2 class="section-title">Proven <span>Results</span></h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <h3>+89%</h3>
-                    <p>Average increase in engagement for our clients</p>
-                </div>
-                <div class="service-card">
-                    <h3>+127%</h3>
-                    <p>Average growth in followers in first 6 months</p>
-                </div>
-                <div class="service-card">
-                    <h3>+233%</h3>
-                    <p>Average increase in lead generation</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section class="testimonials" id="testimonials">
-        <div class="container">
-            <h2 class="section-title">Client <span>Testimonials</span></h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-text">
-                        "ElevateSocial transformed our online presence. We've seen a 150% increase in engagement and a significant boost in sales since working with them."
-                    </div>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah Johnson">
-                        </div>
-                        <div class="author-details">
-                            <h4>Sarah Johnson</h4>
-                            <p>CEO, Beauty Essentials</p>
-                        </div>
+        
+        <div class="logo-gallery">
+            <!-- Logo 1 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-1">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Social Media Marketing</div>
                     </div>
                 </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-text">
-                        "The team at ElevateSocial understands the algorithm like no one else. They helped us go viral multiple times and build a community of loyal followers."
-                    </div>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael Chen">
-                        </div>
-                        <div class="author-details">
-                            <h4>Michael Chen</h4>
-                            <p>Founder, TechGadgets</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-text">
-                        "Their data-driven approach to social media marketing delivered results we never thought possible. ROI has been through the roof!"
-                    </div>
-                    <div class="testimonial-author">
-                        <div class="author-image">
-                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Jessica Williams">
-                        </div>
-                        <div class="author-details">
-                            <h4>Jessica Williams</h4>
-                            <p>Marketing Director, FashionForward</p>
-                        </div>
+                <div class="logo-content">
+                    <h3>Modern Gradient</h3>
+                    <p class="quote">"Elevate your brand beyond expectations"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <h2>Ready to Transform Your Social Media?</h2>
-            <p>Book a free consultation with our experts today and start your journey to social media success.</p>
-            <a href="#" class="btn" id="ctaBtn">Book An Appointment</a>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <h3>ElevateSocial</h3>
-                    <p>We're a leading social media marketing agency dedicated to helping brands grow their online presence and achieve measurable results.</p>
-                    <div class="social-links">
-                        <!-- Replace # with your actual TikTok profile URL -->
-                        <a href="https://www.tiktok.com/@yourusername" target="_blank"><i class="fab fa-tiktok"></i></a>
-                        <!-- Replace # with your actual Instagram profile URL -->
-                        <a href="https://www.instagram.com/yourusername" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            
+            <!-- Logo 2 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-2">
+                        <div class="logo-title">ES</div>
+                        <div class="logo-subtitle">ELEVATE SOCIAL</div>
                     </div>
                 </div>
-                <div class="footer-column">
-                    <h3>Services</h3>
-                    <ul>
-                        <li><a href="#">Social Media Management</a></li>
-                        <li><a href="#">Content Creation</a></li>
-                        <li><a href="#">Paid Social Advertising</a></li>
-                        <li><a href="#">Influencer Marketing</a></li>
-                        <li><a href="#">Analytics & Reporting</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Contact Us</h3>
-                    <p><i class="fas fa-map-marker-alt"></i> 123 Marketing Ave, New York, NY</p>
-                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
-                    <p><i class="fas fa-envelope"></i> info@elevatesocial.com</p>
+                <div class="logo-content">
+                    <h3>Circular Minimalist</h3>
+                    <p class="quote">"Simple designs make lasting impressions"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
                 </div>
             </div>
-            <div class="copyright">
-                <p>&copy; 2023 ElevateSocial. All rights reserved.</p>
+            
+            <!-- Logo 3 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-3">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA EXPERTS</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Dark Professional</h3>
+                    <p class="quote">"Expertise that shines in the digital darkness"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 4 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-4">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Beyond Ordinary Marketing</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Shimmer Effect</h3>
+                    <p class="quote">"Stand out from the ordinary"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 5 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-5">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Double Border</h3>
+                    <p class="quote">"Double the impact, double the results"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 6 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-6">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Connect • Engage • Grow</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Vibrant Gradient</h3>
+                    <p class="quote">"Vibrant brands attract vibrant audiences"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 7 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-7">
+                        <div class="logo-title">ES</div>
+                        <div class="logo-subtitle">ELEVATE SOCIAL</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Hexagon Shape</h3>
+                    <p class="quote">"Precision in every digital strategy"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 8 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-8">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Creative Digital Solutions</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Dashed Border</h3>
+                    <p class="quote">"Thinking outside the border"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 9 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-9">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Angular Design</h3>
+                    <p class="quote">"Sharp strategies for rounded results"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 10 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-10">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Digital Growth Experts</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Underline Accent</h3>
+                    <p class="quote">"Underlining your digital success"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 11 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-11">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Left Accent Border</h3>
+                    <p class="quote">"Accent on excellence"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 12 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-12">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Next Level Marketing</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Angular Gradient</h3>
+                    <p class="quote">"Taking brands to the next level"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 13 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-13">
+                        <div class="logo-title">ES</div>
+                        <div class="logo-subtitle">ELEVATE SOCIAL</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Corner Accents</h3>
+                    <p class="quote">"Attention to detail in every corner"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 14 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-14">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Pink Circle</h3>
+                    <p class="quote">"Bold choices create memorable brands"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 15 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-15">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Digital Excellence</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Inset Border</h3>
+                    <p class="quote">"Excellence in every pixel"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 16 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-16">
+                        <div class="logo-title">ES</div>
+                        <div class="logo-subtitle">ELEVATE SOCIAL</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Angular Clip</h3>
+                    <p class="quote">"Cutting-edge social strategies"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 17 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-17">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Soft Shadow</h3>
+                    <p class="quote">"Making an impact with subtlety"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 18 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-18">
+                        <div class="logo-title">ELEVATE<span class="logo-accent">SOCIAL</span></div>
+                        <div class="logo-subtitle">Growth Partners</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Pill Shape</h3>
+                    <p class="quote">"The remedy for poor social engagement"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 19 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-19">
+                        <div class="logo-title">ES</div>
+                        <div class="logo-subtitle">ELEVATE SOCIAL</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Animated Border</h3>
+                    <p class="quote">"Always moving forward"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Logo 20 -->
+            <div class="logo-card">
+                <div class="logo-display">
+                    <div class="logo-20">
+                        <div class="logo-title">ELEVATE</div>
+                        <div class="logo-subtitle">SOCIAL MEDIA MARKETING</div>
+                    </div>
+                </div>
+                <div class="logo-content">
+                    <h3>Double Border</h3>
+                    <p class="quote">"Layered strategies for maximum impact"</p>
+                    <div class="logo-actions">
+                        <button class="action-btn">Select</button>
+                        <button class="action-btn">Download</button>
+                    </div>
+                </div>
             </div>
         </div>
-    </footer>
+        
+        <footer>
+            <p>© 2023 ElevateSocial. All logo designs are property of ElevateSocial.</p>
+            <p>Choose your favorite logo and use it to represent your brand across all platforms!</p>
+        </footer>
+    </div>
 
     <script>
-        // Function to handle the appointment booking
-        function bookAppointment() {
-            // Replace this with your actual Instagram URL
-            const instagramUrl = 'https://www.instagram.com/yourprofile/';
-            window.open(instagramUrl, '_blank');
-        }
-        
-        // Add event listeners to both buttons
-        document.getElementById('appointmentBtn').addEventListener('click', bookAppointment);
-        document.getElementById('ctaBtn').addEventListener('click', bookAppointment);
-        
-        // Instructions for logo download
-        console.log("To use the logo as your TikTok profile:");
-        console.log("1. On mobile: Take a screenshot of the logo section");
-        console.log("2. Open your photos and crop the image to a square around the logo");
-        console.log("3. Use this cropped image as your TikTok profile picture");
+        // Function to handle logo selection
+        document.querySelectorAll('.action-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.textContent === 'Select') {
+                    const logoCard = this.closest('.logo-card');
+                    const logoTitle = logoCard.querySelector('h3').textContent;
+                    alert(`You've selected the "${logoTitle}" logo!`);
+                } else if (this.textContent === 'Download') {
+                    alert('To download: Right-click on the logo and select "Save Image As"');
+                }
+            });
+        });
     </script>
 </body>
 </html>
